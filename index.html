@@ -1,81 +1,209 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
     <title>shodan</title>
-    <meta
-      name="description"
-      content="shodanのホームページ"
-    />
-    <link
-      rel="shortcut icon"
-      type="image/x-icon"
-      href="/assets/images/favicon.png"
-    />
+    <meta name="description" content="shodanのホームページ" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
-    <h1>shodan</h1>
+    <header class="entrance">
+      <div class="door">
+        <div class="door-top">
+          <div class="top-left">
+            <h1 class="site-title">shodan</h1>
+            <nav class="top-nav" aria-label="ページ内リンク">
+              <a href="#about">about</a>
+              <a href="#likes">likes</a>
+              <a href="#links">links</a>
+            </nav>
+          </div>
+          <div class="theme-switch">
+            <input type="checkbox" id="theme" class="theme-toggle" />
+            <label for="theme" class="theme-label"
+              ><span class="theme-glyph" aria-hidden="true"></span>light<span
+                class="sr-only"
+              >
+                mode</span
+              ></label
+            >
+          </div>
+        </div>
 
-    <blockquote>
-      <p>最初から 自分信じて やってれば 良かったのよ</p>
-      <cite>安達哲. さくらの唄(3). 講談社, 1991, p.253</cite>
-    </blockquote>
+        <figure class="door-photo">
+          <img
+            src="assets/images/harbor.jpg"
+            alt="港のモノクロ写真"
+            width="960"
+            height="720"
+            fetchpriority="high"
+          />
+        </figure>
 
-    <img src="/assets/images/image.png" alt="TOP画像" />
+        <figure class="sig-quote">
+          <blockquote>
+            <p>最初から 自分信じて やってれば 良かったのよ</p>
+          </blockquote>
+          <figcaption>
+            — 安達哲. <cite>さくらの唄(3)</cite>. 講談社, 1991, p.253
+          </figcaption>
+        </figure>
+      </div>
 
-    <h2>links</h2>
-    <ul>
-      <li><a href="https://github.com/junohm410">GitHub</a></li>
-      <li><a href="https://shodan.hatenablog.jp">hatenablog</a></li>
-      <li><a href="https://twitter.com/tonseishodan">Twitter</a></li>
-      <li><a href="https://sizu.me/shodan">sizu.me</a></li>
-    </ul>
+      <a href="#about" class="scroll-cue" aria-label="本文へ移動">↓</a>
+    </header>
 
-    <h2>about</h2>
-    <p>プログラマ。異職種転職組。主に Ruby / TypeScript</p>
+    <div class="content-shell">
+      <main>
+        <section id="about" aria-labelledby="heading-about">
+          <h2 id="heading-about">about</h2>
+          <p>Web開発者。異職種転職組。主に Ruby。</p>
+          <p>兵庫県出身。東京や山奥の限界集落で暮らしたのち地元に戻る。</p>
+          <p>
+            衛星放送局、SIer、SNSプラットフォーム等での勤務を経て、
+            キャリアブレイク中にプログラミングを学び、現在はWeb系の受託開発。
+          </p>
+          <p>
+            ハンドルネームの「shodan」は、昔やっていた囲碁の棋力が初段で、
+            友人がそれをあだ名として呼んでいたことから。
+          </p>
+        </section>
 
-    <h3>キャリア</h3>
-    <p>
-      衛星放送局 → SIer → SNSプラットフォーム →
-      キャリアブレイク(プログラミング学習) → Web系受託開発企業
-    </p>
+        <section id="likes" aria-labelledby="heading-likes">
+          <h2 id="heading-likes">likes</h2>
+          <ul class="tree">
+            <li>
+              <span class="tree-key">映画</span>
+              <ul>
+                <li>名画座での映画鑑賞</li>
+                <li>サイレント映画</li>
+              </ul>
+            </li>
+            <li>
+              <span class="tree-key">音楽</span>
+              <ul>
+                <li>ロック（60〜70年代）</li>
+                <li>モダンジャズ</li>
+                <li>クラシック</li>
+              </ul>
+            </li>
+            <li>
+              <span class="tree-key">楽器演奏</span>
+              <ul>
+                <li>クラシックギター</li>
+              </ul>
+            </li>
+            <li>
+              <span class="tree-key">読書</span>
+              <ul>
+                <li>哲学</li>
+              </ul>
+            </li>
+            <li>
+              <span class="tree-key">ウェイトトレーニング</span>
+            </li>
+          </ul>
+        </section>
 
-    <h3>住まい</h3>
-    <p>兵庫県 → 東京 → 山奥の限界集落 → 兵庫県</p>
+        <section id="links" aria-labelledby="heading-links">
+          <h2 id="heading-links">links</h2>
+          <ul class="link-list">
+            <li>
+              <a href="https://github.com/junohm410" rel="me">
+                <svg
+                  class="link-icon"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  shape-rendering="crispEdges"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M1 2h14v12H1zM2 3v10h12V3zM4 5h1v1H4zM5 6h1v1H5zM6 7h1v1H6zM5 8h1v1H5zM4 9h1v1H4zM8 9h4v1H8z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <span class="link-host">github.com/junohm410</span>
+            </li>
+            <li>
+              <a href="https://shodan.hatenablog.jp" rel="me">
+                <svg
+                  class="link-icon"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  shape-rendering="crispEdges"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M3 1h8v1H3zM11 2h1v1h-1zM12 3h1v1h-1zM10 2h1v3h-1zM10 4h3v1h-3zM3 14h10v1H3zM3 1h1v14H3zM12 4h1v11h-1zM5 6h5v1H5zM5 9h6v1H5zM5 11h4v1H5z"
+                  />
+                </svg>
+                <span>hatenablog</span>
+              </a>
+              <span class="link-host">shodan.hatenablog.jp</span>
+            </li>
+            <li>
+              <a href="https://twitter.com/tonseishodan" rel="me">
+                <svg
+                  class="link-icon"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  shape-rendering="crispEdges"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M2 2h12v1H2zM1 3h1v7H1zM14 3h1v7h-1zM2 10h3v1H2zM8 10h6v1H8zM4 11h1v3H4zM5 13h1v1H5zM6 12h1v1H6zM7 11h1v1H7zM4 6h2v1H4zM7 6h2v1H7zM10 6h2v1h-2z"
+                  />
+                </svg>
+                <span>Twitter</span>
+              </a>
+              <span class="link-host">@tonseishodan</span>
+            </li>
+            <li>
+              <a href="https://sizu.me/shodan" rel="me">
+                <svg
+                  class="link-icon"
+                  viewBox="0 0 16 16"
+                  width="14"
+                  height="14"
+                  shape-rendering="crispEdges"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M2 2h11v1H2zM2 13h11v1H2zM2 2h1v12H2zM4 2h1v12H4zM13 3h1v10h-1zM6 5h5v1H6zM6 8h5v1H6zM6 10h3v1H6z"
+                  />
+                </svg>
+                <span>sizu.me</span>
+              </a>
+              <span class="link-host">sizu.me/shodan</span>
+            </li>
+          </ul>
+        </section>
+      </main>
 
-    <h3>好きなこと</h3>
-    <ul>
-      <li>
-        映画
-        <ul>
-          <li>名画座での映画鑑賞</li>
-          <li>サイレント映画</li>
-        </ul>
-      </li>
-      <li>
-        音楽
-        <ul>
-          <li>Grateful Dead</li>
-          <li>モダンジャズ</li>
-          <li>クラシック</li>
-        </ul>
-      </li>
-      <li>
-        楽器演奏
-        <ul>
-          <li>クラシックギター</li>
-        </ul>
-      </li>
-      <li>ウェイトトレーニング</li>
-    </ul>
-
-    <h3>ハンドルネーム</h3>
-    <p>
-      昔やっていた囲碁の棋力が初段で、友人がそれをあだ名として私のことを呼んでいるから
-    </p>
-
-    <p>inspired by <a href="https://html.energy/index.html">html energy</a></p>
+      <footer>
+        <span
+          >inspired by
+          <a href="https://html.energy/index.html">html energy</a></span
+        >
+        <img
+          src="assets/images/banner.svg"
+          alt="shodan"
+          width="88"
+          height="31"
+          class="banner"
+        />
+      </footer>
+    </div>
   </body>
 </html>
