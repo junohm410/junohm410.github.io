@@ -3,54 +3,61 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark light" />
+    <meta name="color-scheme" content="dark" />
     <title>shodan</title>
     <meta name="description" content="shodanのホームページ" />
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
-    <input
-      type="checkbox"
-      id="theme"
-      class="theme-toggle"
-      aria-label="カラーモード切替"
-    />
-    <div class="page">
-      <header class="entrance">
-        <div class="door">
-          <div class="door-top">
-            <div class="top-left">
-              <h1 class="site-title">shodan</h1>
-              <nav class="top-nav" aria-label="ページ内リンク">
-                <a href="#about">about</a>
-                <a href="#likes">likes</a>
-                <a href="#links">links</a>
-              </nav>
-            </div>
-            <label for="theme" class="theme-label"></label>
+    <header class="entrance">
+      <div class="door">
+        <div class="door-top">
+          <div class="top-left">
+            <h1 class="site-title">shodan</h1>
+            <nav class="top-nav" aria-label="ページ内リンク">
+              <a href="#about">about</a>
+              <a href="#likes">likes</a>
+              <a href="#links">links</a>
+            </nav>
           </div>
-
-          <figure class="door-photo">
-            <img
-              src="assets/images/harbor.jpg"
-              alt="港のモノクロ写真"
-              width="960"
-              height="720"
-              decoding="async"
-            />
-          </figure>
-
-          <blockquote class="sig-quote">
-            <p>最初から 自分信じて やってれば 良かったのよ</p>
-            <cite>— 安達哲. さくらの唄(3). 講談社, 1991, p.253</cite>
-          </blockquote>
+          <div class="theme-switch">
+            <input type="checkbox" id="theme" class="theme-toggle" />
+            <label for="theme" class="theme-label"
+              ><span class="theme-glyph" aria-hidden="true"></span>light<span
+                class="sr-only"
+              >
+                mode</span
+              ></label
+            >
+          </div>
         </div>
 
-        <a href="#about" class="scroll-cue" aria-label="本文へ移動">↓</a>
-      </header>
+        <figure class="door-photo">
+          <img
+            src="assets/images/harbor.jpg"
+            alt="港のモノクロ写真"
+            width="960"
+            height="720"
+            fetchpriority="high"
+          />
+        </figure>
 
-      <main class="main-col">
+        <figure class="sig-quote">
+          <blockquote>
+            <p>最初から 自分信じて やってれば 良かったのよ</p>
+          </blockquote>
+          <figcaption>
+            — 安達哲. <cite>さくらの唄(3)</cite>. 講談社, 1991, p.253
+          </figcaption>
+        </figure>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="本文へ移動">↓</a>
+    </header>
+
+    <div class="content-shell">
+      <main>
         <section id="about" aria-labelledby="heading-about">
           <h2 id="heading-about">about</h2>
           <p>Web開発者。異職種転職組。主に Ruby。</p>
@@ -182,21 +189,21 @@
             </li>
           </ul>
         </section>
-
-        <footer>
-          <span
-            >inspired by
-            <a href="https://html.energy/index.html">html energy</a></span
-          >
-          <img
-            src="assets/images/banner.svg"
-            alt="shodan"
-            width="88"
-            height="31"
-            class="banner"
-          />
-        </footer>
       </main>
+
+      <footer>
+        <span
+          >inspired by
+          <a href="https://html.energy/index.html">html energy</a></span
+        >
+        <img
+          src="assets/images/banner.svg"
+          alt="shodan"
+          width="88"
+          height="31"
+          class="banner"
+        />
+      </footer>
     </div>
   </body>
 </html>

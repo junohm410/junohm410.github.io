@@ -23,11 +23,11 @@
   - 自身のSNSリンクには `rel="me"` を付与
 - **CSS**:
   - `@layer reset, tokens, layout, components;` で構造を分離
-  - `color-scheme` + `light-dark()` でダーク（漆黒スレート）とライト（低輝度の落ち着いた灰）を一元管理
+  - `color-scheme` + `light-dark()` でダーク（漆黒スレート）とライト（低輝度の落ち着いた灰）を一元管理（非対応ブラウザ向け `@supports` フォールバック付き）
   - Native CSS Nesting、Media Query Range Syntax（`width < 32rem` 等）、論理プロパティを使用
 - **画像・アイコン**:
-  - TOP画像は無加工のモノクロ港写真（`assets/images/harbor.jpg`、960×720 軽量 JPEG）
-  - ファビコン（`favicon.svg`）・88×31バナー（`banner.svg`）・リンクアイコンはすべて16×16系ドット絵の軽量SVG（`shape-rendering="crispEdges"`）
+  - TOP画像は無加工のモノクロ港写真（`assets/images/harbor.jpg`、960×720 グレースケール・プログレッシブ JPEG、EXIF 除去済）
+  - ファビコン（`favicon.svg`）・リンクアイコンは16×16ドット絵の軽量SVG（`shape-rendering="crispEdges"`）、バナー（`banner.svg`）は88×31ドット絵＋テキストの軽量SVG
   - 外部サービスの公式ブランドロゴを独自改変・再描画しない（汎用アイコンを使うか、使う場合は各社ガイドラインに従い公式アセットを無改変で利用）
 
 ## リポジトリ構造
@@ -73,50 +73,53 @@ python3 -m http.server 8000
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark light" />
+    <meta name="color-scheme" content="dark" />
     <title>記事タイトル - shodan</title>
     <meta name="description" content="記事の説明" />
     <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
     <link rel="stylesheet" href="../assets/css/style.css" />
   </head>
   <body>
-    <input
-      type="checkbox"
-      id="theme"
-      class="theme-toggle"
-      aria-label="カラーモード切替"
-    />
-    <div class="page">
-      <div class="article-shell">
-        <header class="article-top">
-          <div class="top-left">
-            <a class="site-title" href="../index.html">shodan</a>
-            <nav class="top-nav" aria-label="ページ遷移">
-              <a href="../index.html">..</a>
-            </nav>
-          </div>
-          <label for="theme" class="theme-label"></label>
-        </header>
+    <div class="article-shell">
+      <header class="article-top">
+        <div class="top-left">
+          <a class="site-title" href="../index.html">shodan</a>
+          <nav class="top-nav" aria-label="ページ遷移">
+            <a href="../index.html" aria-label="トップページへ戻る">..</a>
+          </nav>
+        </div>
+        <div class="theme-switch">
+          <input type="checkbox" id="theme" class="theme-toggle" />
+          <label for="theme" class="theme-label"
+            ><span class="theme-glyph" aria-hidden="true"></span>light<span
+              class="sr-only"
+            >
+              mode</span
+            ></label
+          >
+        </div>
+      </header>
 
-        <main>
-          <article>
-            <time datetime="YYYY-MM-DD">YYYY-MM-DD</time>
-            <h1>記事タイトル</h1>
-            <!-- 記事内容 -->
-          </article>
-        </main>
+      <main>
+        <article>
+          <time datetime="YYYY-MM-DD">YYYY-MM-DD</time>
+          <h1>記事タイトル</h1>
+          <!-- 記事内容 -->
+        </article>
+      </main>
 
-        <footer>
-          <span><a href="../index.html">..</a></span>
-          <img
-            src="../assets/images/banner.svg"
-            alt="shodan"
-            width="88"
-            height="31"
-            class="banner"
-          />
-        </footer>
-      </div>
+      <footer>
+        <span
+          ><a href="../index.html" aria-label="トップページへ戻る">..</a></span
+        >
+        <img
+          src="../assets/images/banner.svg"
+          alt="shodan"
+          width="88"
+          height="31"
+          class="banner"
+        />
+      </footer>
     </div>
   </body>
 </html>

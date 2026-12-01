@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" width="88" height="31" shape-rendering="crispEdges">
-  <rect width="88" height="31" fill="#14181e"/>
-  <rect x="0" y="0" width="88" height="1" fill="#4c5764"/>
-  <rect x="0" y="30" width="88" height="1" fill="#4c5764"/>
-  <rect x="0" y="0" width="1" height="31" fill="#4c5764"/>
-  <rect x="87" y="0" width="1" height="31" fill="#4c5764"/>
-  <rect x="1" y="1" width="22" height="29" fill="#1c2129"/>
-  <rect x="23" y="1" width="1" height="29" fill="#3a4450"/>
-  <rect x="11" y="5" width="2" height="22" fill="#aeb8c2"/>
-  <rect x="6" y="9" width="12" height="1" fill="#aeb8c2"/>
-  <rect x="7" y="14" width="10" height="1" fill="#aeb8c2"/>
-  <rect x="2" y="11" width="4" height="1" fill="#5e6a77"/>
-  <rect x="18" y="11" width="4" height="1" fill="#5e6a77"/>
-  <rect x="2" y="16" width="5" height="1" fill="#5e6a77"/>
-  <rect x="17" y="16" width="5" height="1" fill="#5e6a77"/>
-  <rect x="6" y="8" width="1" height="1" fill="#a84444"/>
-  <rect x="17" y="8" width="1" height="1" fill="#a84444"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 31" width="88" height="31">
+  <g shape-rendering="crispEdges">
+    <rect width="88" height="31" fill="#14181e"/>
+    <rect x="0" y="0" width="88" height="1" fill="#4c5764"/>
+    <rect x="0" y="30" width="88" height="1" fill="#4c5764"/>
+    <rect x="0" y="0" width="1" height="31" fill="#4c5764"/>
+    <rect x="87" y="0" width="1" height="31" fill="#4c5764"/>
+    <rect x="1" y="1" width="22" height="29" fill="#1c2129"/>
+    <rect x="23" y="1" width="1" height="29" fill="#3a4450"/>
+    <rect x="11" y="5" width="2" height="22" fill="#aeb8c2"/>
+    <rect x="6" y="9" width="12" height="1" fill="#aeb8c2"/>
+    <rect x="7" y="14" width="10" height="1" fill="#aeb8c2"/>
+    <rect x="2" y="11" width="4" height="1" fill="#5e6a77"/>
+    <rect x="18" y="11" width="4" height="1" fill="#5e6a77"/>
+    <rect x="2" y="16" width="5" height="1" fill="#5e6a77"/>
+    <rect x="17" y="16" width="5" height="1" fill="#5e6a77"/>
+    <rect x="6" y="8" width="1" height="1" fill="#a84444"/>
+    <rect x="17" y="8" width="1" height="1" fill="#a84444"/>
+    <rect x="31" y="18" width="48" height="1" fill="#3a4450"/>
+  </g>
   <text x="31" y="14" fill="#cdd5dd" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="bold">shodan</text>
-  <rect x="31" y="18" width="48" height="1" fill="#3a4450"/>
   <text x="31" y="26" fill="#7c8794" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="7">hyogo / jp</text>
 </svg>
